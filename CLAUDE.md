@@ -10,6 +10,7 @@ Short promotional videos (first project: clothing promotion), produced as progra
 - **Look defaults:** vertical 1080x1920, 30 fps (final 60 fps), Sora + Inter, short captions on, 15 to 30 seconds. Brand colours/fonts override when the user provides them.
 - **Workflow:** Stage 1 storyboard + claims list, user approves; Stage 2 build and render. No publishing: files go to the user via `SendUserFile`. Commit and push to GitHub only when asked.
 - **AI generation approval (Higgsfield, Runway or any paid tool):** before every submission, show the user the exact prompt, which file is used for which role (e.g. front/back garment photos, source clip and its trimmed length), the resolution and the credit cost, and wait for an explicit "approve" in the user's own message. A budget instruction ("use the remaining credits") is not approval of a prompt that changed afterwards. Ask when anything is ambiguous, for example whether an accessory in a reference photo is part of the garment. Never submit after editing a prompt the user has not seen.
+- **Kids projects (`videos/kids-*`):** follow `.claude/skills/kids-content-review/SKILL.md` for every script, storyboard and result. No real children's photos, video or voices in AI tools; no ads or purchase calls aimed at children; no lookalikes of existing characters. Exception to "no music", decided by the user on 2026-12-16: the number-song pilot may have a song, but its source and licence must be approved by the user and recorded before use. All paid AI (Higgsfield, OpenArt, Runway) still needs the user's explicit approval of the exact prompt, inputs and cost first.
 - Use the user's own wording for the brand; reply in the language they write in.
 
 ## Layout
@@ -19,6 +20,8 @@ Short promotional videos (first project: clothing promotion), produced as progra
 - `.claude/agents/webdev.md`: UI designer + front-end coder for simple single-file HTML pages that open offline on iPhone; output goes to `apps/<name>/index.html`.
 - `.claude/skills/video-render/`: scene template, fonts, `scripts/` (setup, voice, render).
 - `videos/<project>/`: per-video storyboard, scene HTML, script, final MP4 (add when a video is made).
+- `.claude/skills/kids-content-review/`: checklist for children's videos.
+- `videos/kids-pilot/`: two pilots for a children's video series (numbers 1 to 10 as a song + animation; the pilot profession with AI visuals).
 
 ## Status
 Pipeline copied from the Genesis repo on 2026-10-04 and path-renamed. Tested in this repo on 2026-10-04: `setup.sh`, a still render and an 11 s silent 1080x1920 MP4 render of the template (330 frames, 15 s). NOT yet tested in this repo: `voice_setup.sh` and `speak.py` (Kokoro model download, voice-over, timing JSON) and rendering with audio; the scene template is still a finance sample and has no promo scenes yet.
