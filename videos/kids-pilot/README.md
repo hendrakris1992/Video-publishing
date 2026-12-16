@@ -9,7 +9,9 @@ Dimulai 2026-12-16. Dua pilot untuk menguji alur kerja sebelum membuat seri.
 
 ## Keputusan pengguna (belum ada jawaban = belum diputuskan)
 - Diputuskan: kedua pilot dibuat; pilot profesi memakai visual AI; pilot angka berupa lagu + animasi.
-- **Belum diputuskan:** rentang usia (asumsi sementara 3 sampai 5 tahun), bahasa (asumsi sementara Indonesia), platform dan panjang (asumsi sementara vertikal 9:16, 30 sampai 45 detik), suara/lagu (lihat di bawah), karakter maskot.
+- Diputuskan 2026-12-16: usia penonton 3 sampai 5 tahun, bahasa Indonesia, platform ponsel vertikal 9:16, panjang sekitar 30 sampai 40 detik, maskot pilot berupa kucing yang lucu (Pilot Mimi).
+- Suara: uji coba dengan Piper `id_ID` (gratis). Lisensi dataset non-komersial, jadi hanya uji coba (lihat `profesi-pilot/audio.md`).
+- **Belum diputuskan:** sumber suara dan lagu untuk versi yang diunggah (rekam sendiri atau alat berlisensi jelas), karakter pilot angka 1 sampai 10.
 
 ## Aturan khusus proyek anak
 - Semua aturan `CLAUDE.md` berlaku, termasuk **approval pengguna untuk setiap pemakaian kredit Higgsfield atau alat berbayar lain** (prompt persis, file per peran, resolusi, biaya, lalu tunggu "approve").
